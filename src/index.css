@@ -1,0 +1,88 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    box-sizing: border-box;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  body {
+    background-color: #FAF7F2;
+    color: #26151B;
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 19px;
+    line-height: 1.65;
+    overflow-x: hidden;
+    position: relative;
+    cursor: default;
+  }
+
+  h1, h2, h3, h4, .font-marcellus {
+    font-family: 'Marcellus', Georgia, serif;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 7px;
+}
+::-webkit-scrollbar-track {
+  background: #FAF7F2;
+}
+::-webkit-scrollbar-thumb {
+  background: #C9A24B;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #421D2A;
+}
+
+/* Shimmer gold text */
+.gold-shimmer {
+  background: linear-gradient(135deg, #ECC870 0%, #FFF5D0 30%, #C9A24B 60%, #E2BA55 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Luxury Grape Brown Gradient */
+.grape-gradient {
+  background: linear-gradient(145deg, #4A232E 0%, #381822 50%, #2A101A 100%);
+}
+
+/* Luxury Off-white silk gradient */
+.offwhite-ambient {
+  background:
+    radial-gradient(circle at 12% 15%, rgba(201, 162, 75, 0.05), transparent 45%),
+    radial-gradient(circle at 88% 85%, rgba(66, 29, 42, 0.04), transparent 50%),
+    linear-gradient(to bottom, #FAF7F2 0%, #FFFDF9 50%, #FAF4EB 100%);
+}
+
+/* Realistic Wax Seal 3D effect */
+.wax-seal-badge {
+  background: radial-gradient(circle at 35% 30%, #6E3849, #421D2A 60%, #29101A 100%);
+  box-shadow:
+    0 6px 16px rgba(35, 14, 22, 0.45),
+    inset 0 1.5px 3px rgba(255, 255, 255, 0.25),
+    inset 0 -2px 4px rgba(0, 0, 0, 0.45);
+}
+
+.wax-seal-gold-badge {
+  background: radial-gradient(circle at 35% 30%, #F5D77F, #C9A24B 60%, #87621B 100%);
+  box-shadow:
+    0 6px 16px rgba(135, 98, 27, 0.45),
+    inset 0 1.5px 3px rgba(255, 255, 255, 0.4),
+    inset 0 -2px 4px rgba(0, 0, 0, 0.35);
+}
+
+/* Subtle gold border glow */
+.gold-border-glow {
+  border-color: rgba(201, 162, 75, 0.45);
+  box-shadow: 0 0 15px rgba(201, 162, 75, 0.12);
+}
